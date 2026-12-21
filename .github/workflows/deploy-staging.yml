@@ -1,0 +1,10 @@
+name: deploy-staging
+on:
+  push:
+    branches: ['piloto/deploy']
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - run: echo "publicacao falsa, nada e publicado"; sleep 20; exit 1
