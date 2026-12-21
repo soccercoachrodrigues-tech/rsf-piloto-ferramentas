@@ -7,4 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     environment: staging
     steps:
-      - run: echo "publicacao falsa, nada e publicado"; sleep 120
+      - run: echo "publicacao falsa, nada e publicado"; sleep 20; exit 1
